@@ -3,7 +3,7 @@
   "name": "제빵기능사",
   "series": "기능사",
   "field": "식품.가공",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "schedule": [
     {
       "round": "제1회",
@@ -442,7 +442,7 @@
     {
       "round": "제32회",
       "written_reg_start": "2026-10-13",
-      "written_reg_end": "2026-10-13",
+      "written_reg_end": "2026-10-14",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-10-19",
@@ -470,7 +470,7 @@
     {
       "round": "제34회",
       "written_reg_start": "2026-10-27",
-      "written_reg_end": "2026-10-27",
+      "written_reg_end": "2026-10-28",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-11-02",
@@ -484,7 +484,7 @@
     {
       "round": "제35회",
       "written_reg_start": "2026-11-03",
-      "written_reg_end": "2026-11-03",
+      "written_reg_end": "2026-11-04",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-11-09",
@@ -498,7 +498,7 @@
     {
       "round": "제36회",
       "written_reg_start": "2026-11-10",
-      "written_reg_end": "2026-11-10",
+      "written_reg_end": "2026-11-11",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-11-16",
@@ -512,7 +512,7 @@
     {
       "round": "제37회",
       "written_reg_start": "2026-11-17",
-      "written_reg_end": "2026-11-17",
+      "written_reg_end": "2026-11-18",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-11-23",
@@ -526,7 +526,7 @@
     {
       "round": "제38회",
       "written_reg_start": "2026-11-24",
-      "written_reg_end": "2026-11-24",
+      "written_reg_end": "2026-11-25",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-11-30",
