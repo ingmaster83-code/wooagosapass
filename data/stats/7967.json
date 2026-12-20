@@ -3,7 +3,7 @@
   "name": "미용사(메이크업)",
   "series": "기능사",
   "field": "이용.숙박.여행.오락.스포츠",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "schedule": [
     {
       "round": "제1회",
@@ -568,7 +568,7 @@
     {
       "round": "제41회",
       "written_reg_start": "2026-12-15",
-      "written_reg_end": "2026-12-16",
+      "written_reg_end": "2026-12-15",
       "written_exam_start": "",
       "written_exam_end": "",
       "written_pass": "2026-12-21",
