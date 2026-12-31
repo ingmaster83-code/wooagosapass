@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30",
-  "count": 613,
+  "updated": "2026-12-31",
+  "count": 611,
   "items": [
     {
       "jmcd": "0752",
@@ -1164,7 +1164,7 @@
     },
     {
       "jmcd": "1600",
-      "name": "기상기사",
+      "name": "기상기후기사",
       "qual_type": "T",
       "qual_name": "국가기술자격",
       "series": "기사",
@@ -1437,6 +1437,14 @@
     {
       "jmcd": "2481",
       "name": "산림산업기사",
+      "qual_type": "T",
+      "qual_name": "국가기술자격",
+      "series": "기사",
+      "field": "농림어업"
+    },
+    {
+      "jmcd": "1570",
+      "name": "산림종묘기사",
       "qual_type": "T",
       "qual_name": "국가기술자격",
       "series": "기사",
@@ -1977,14 +1985,6 @@
       "qual_name": "국가기술자격",
       "series": "기사",
       "field": "보건.의료"
-    },
-    {
-      "jmcd": "1570",
-      "name": "임업종묘기사",
-      "qual_type": "T",
-      "qual_name": "국가기술자격",
-      "series": "기사",
-      "field": "농림어업"
     },
     {
       "jmcd": "1613",
@@ -2573,14 +2573,6 @@
     {
       "jmcd": "1511",
       "name": "포장기사",
-      "qual_type": "T",
-      "qual_name": "국가기술자격",
-      "series": "기사",
-      "field": "경영.회계.사무"
-    },
-    {
-      "jmcd": "2431",
-      "name": "포장산업기사",
       "qual_type": "T",
       "qual_name": "국가기술자격",
       "series": "기사",
@@ -3281,14 +3273,6 @@
       "qual_name": "국가기술자격",
       "series": "기능사",
       "field": "건설"
-    },
-    {
-      "jmcd": "6792",
-      "name": "석공예기능사",
-      "qual_type": "T",
-      "qual_name": "국가기술자격",
-      "series": "기능사",
-      "field": "인쇄.목재.가구.공예"
     },
     {
       "jmcd": "6960",
