@@ -3,47 +3,47 @@
   "name": "공조냉동기계산업기사",
   "series": "기사",
   "field": "기계",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "schedule": [
     {
       "round": "제1회",
-      "written_reg_start": "2026-01-12",
-      "written_reg_end": "2026-01-15",
+      "written_reg_start": "2027-01-18",
+      "written_reg_end": "2027-01-21",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-03-11",
-      "prac_reg_start": "2026-03-23",
-      "prac_reg_end": "2026-03-26",
-      "prac_exam_start": "2026-04-18",
-      "prac_exam_end": "2026-05-06",
+      "written_pass": "2027-03-10",
+      "prac_reg_start": "2027-03-22",
+      "prac_reg_end": "2027-03-25",
+      "prac_exam_start": "2027-04-17",
+      "prac_exam_end": "2027-05-04",
       "prac_pass_start": "",
       "prac_pass_end": ""
     },
     {
       "round": "제2회",
-      "written_reg_start": "2026-04-20",
-      "written_reg_end": "2026-04-23",
+      "written_reg_start": "2027-04-12",
+      "written_reg_end": "2027-04-15",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-06-10",
-      "prac_reg_start": "2026-06-22",
-      "prac_reg_end": "2026-06-25",
-      "prac_exam_start": "2026-07-18",
-      "prac_exam_end": "2026-08-05",
+      "written_pass": "2027-06-02",
+      "prac_reg_start": "2027-06-15",
+      "prac_reg_end": "2027-06-18",
+      "prac_exam_start": "2027-07-10",
+      "prac_exam_end": "2027-07-28",
       "prac_pass_start": "",
       "prac_pass_end": ""
     },
     {
       "round": "제3회",
-      "written_reg_start": "2026-07-20",
-      "written_reg_end": "2026-07-23",
+      "written_reg_start": "2027-07-20",
+      "written_reg_end": "2027-07-23",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-09-09",
-      "prac_reg_start": "2026-09-21",
-      "prac_reg_end": "2026-09-28",
-      "prac_exam_start": "2026-10-24",
-      "prac_exam_end": "2026-11-15",
+      "written_pass": "2027-09-08",
+      "prac_reg_start": "2027-09-21",
+      "prac_reg_end": "2027-09-24",
+      "prac_exam_start": "2027-10-30",
+      "prac_exam_end": "2027-11-19",
       "prac_pass_start": "",
       "prac_pass_end": ""
     }
@@ -51,7 +51,7 @@
   "fee": {
     "written": "19400",
     "practical": "83900",
-    "raw": "1차 : 19400, 2차 : 83900"
+    "raw": "필기: 19400, 실기: 83900"
   },
   "info": [
     {
@@ -68,69 +68,7 @@
     }
   ],
   "stats": {
-    "written": [
-      {
-        "year": 2021,
-        "applicants": 9333,
-        "passers": 3323,
-        "passRate": 35.6
-      },
-      {
-        "year": 2022,
-        "applicants": 9698,
-        "passers": 2087,
-        "passRate": 21.5
-      },
-      {
-        "year": 2023,
-        "applicants": 10032,
-        "passers": 2341,
-        "passRate": 23.3
-      },
-      {
-        "year": 2024,
-        "applicants": 9188,
-        "passers": 2223,
-        "passRate": 24.2
-      },
-      {
-        "year": 2025,
-        "applicants": 10414,
-        "passers": 2780,
-        "passRate": 26.7
-      }
-    ],
-    "practical": [
-      {
-        "year": 2021,
-        "applicants": 4195,
-        "passers": 2678,
-        "passRate": 63.8
-      },
-      {
-        "year": 2022,
-        "applicants": 3272,
-        "passers": 1990,
-        "passRate": 60.8
-      },
-      {
-        "year": 2023,
-        "applicants": 3282,
-        "passers": 1702,
-        "passRate": 51.9
-      },
-      {
-        "year": 2024,
-        "applicants": 3636,
-        "passers": 1765,
-        "passRate": 48.5
-      },
-      {
-        "year": 2025,
-        "applicants": 4117,
-        "passers": 2083,
-        "passRate": 50.6
-      }
-    ]
+    "written": [],
+    "practical": []
   }
 }

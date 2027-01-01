@@ -3,33 +3,33 @@
   "name": "철도차량정비기능장",
   "series": "기능장",
   "field": "기계",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "schedule": [
     {
-      "round": "제79회",
-      "written_reg_start": "2026-01-06",
-      "written_reg_end": "2026-01-09",
+      "round": "제81회",
+      "written_reg_start": "2027-01-05",
+      "written_reg_end": "2027-01-08",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-01-30",
-      "prac_reg_start": "2026-02-02",
-      "prac_reg_end": "2026-02-05",
-      "prac_exam_start": "2026-03-14",
-      "prac_exam_end": "2026-04-01",
+      "written_pass": "2027-01-29",
+      "prac_reg_start": "2027-02-02",
+      "prac_reg_end": "2027-02-05",
+      "prac_exam_start": "2027-03-13",
+      "prac_exam_end": "2027-03-31",
       "prac_pass_start": "",
       "prac_pass_end": ""
     },
     {
-      "round": "제80회",
-      "written_reg_start": "2026-06-08",
-      "written_reg_end": "2026-06-11",
+      "round": "제82회",
+      "written_reg_start": "2027-06-07",
+      "written_reg_end": "2027-06-10",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-07-15",
-      "prac_reg_start": "2026-07-27",
-      "prac_reg_end": "2026-07-30",
-      "prac_exam_start": "2026-08-29",
-      "prac_exam_end": "2026-09-16",
+      "written_pass": "2027-07-07",
+      "prac_reg_start": "2027-07-26",
+      "prac_reg_end": "2027-07-29",
+      "prac_exam_start": "2027-08-28",
+      "prac_exam_end": "2027-09-17",
       "prac_pass_start": "",
       "prac_pass_end": ""
     }
@@ -37,7 +37,7 @@
   "fee": {
     "written": "34400",
     "practical": "24800",
-    "raw": "1차 : 34400, 2차 : 24800"
+    "raw": "필기: 34400, 실기: 24800"
   },
   "info": [
     {
@@ -54,69 +54,7 @@
     }
   ],
   "stats": {
-    "written": [
-      {
-        "year": 2021,
-        "applicants": 256,
-        "passers": 166,
-        "passRate": 64.8
-      },
-      {
-        "year": 2022,
-        "applicants": 229,
-        "passers": 81,
-        "passRate": 35.4
-      },
-      {
-        "year": 2023,
-        "applicants": 223,
-        "passers": 96,
-        "passRate": 43.0
-      },
-      {
-        "year": 2024,
-        "applicants": 131,
-        "passers": 46,
-        "passRate": 35.1
-      },
-      {
-        "year": 2025,
-        "applicants": 120,
-        "passers": 53,
-        "passRate": 44.2
-      }
-    ],
-    "practical": [
-      {
-        "year": 2021,
-        "applicants": 296,
-        "passers": 88,
-        "passRate": 29.7
-      },
-      {
-        "year": 2022,
-        "applicants": 185,
-        "passers": 9,
-        "passRate": 4.9
-      },
-      {
-        "year": 2023,
-        "applicants": 195,
-        "passers": 17,
-        "passRate": 8.7
-      },
-      {
-        "year": 2024,
-        "applicants": 114,
-        "passers": 16,
-        "passRate": 14.0
-      },
-      {
-        "year": 2025,
-        "applicants": 88,
-        "passers": 24,
-        "passRate": 27.3
-      }
-    ]
+    "written": [],
+    "practical": []
   }
 }

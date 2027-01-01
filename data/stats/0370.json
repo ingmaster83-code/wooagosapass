@@ -3,19 +3,19 @@
   "name": "항공기관기술사",
   "series": "기술사",
   "field": "기계",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "schedule": [
     {
-      "round": "제140회",
-      "written_reg_start": "2026-07-13",
-      "written_reg_end": "2026-07-16",
+      "round": "제143회",
+      "written_reg_start": "2027-07-12",
+      "written_reg_end": "2027-07-15",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-10-07",
-      "prac_reg_start": "2026-08-31",
-      "prac_reg_end": "2026-10-15",
-      "prac_exam_start": "2026-11-14",
-      "prac_exam_end": "2026-11-28",
+      "written_pass": "2027-10-20",
+      "prac_reg_start": "2027-09-20",
+      "prac_reg_end": "2027-11-04",
+      "prac_exam_start": "2027-12-04",
+      "prac_exam_end": "2027-12-17",
       "prac_pass_start": "",
       "prac_pass_end": ""
     }
@@ -23,7 +23,7 @@
   "fee": {
     "written": "67800",
     "practical": "87100",
-    "raw": "1차 : 67800, 2차 : 87100"
+    "raw": "필기: 67800, 면접: 87100"
   },
   "info": [
     {
@@ -40,69 +40,7 @@
     }
   ],
   "stats": {
-    "written": [
-      {
-        "year": 2021,
-        "applicants": 21,
-        "passers": 8,
-        "passRate": 38.1
-      },
-      {
-        "year": 2022,
-        "applicants": 13,
-        "passers": 5,
-        "passRate": 38.5
-      },
-      {
-        "year": 2023,
-        "applicants": 10,
-        "passers": 2,
-        "passRate": 20.0
-      },
-      {
-        "year": 2024,
-        "applicants": 8,
-        "passers": 3,
-        "passRate": 37.5
-      },
-      {
-        "year": 2025,
-        "applicants": 9,
-        "passers": 5,
-        "passRate": 55.6
-      }
-    ],
-    "practical": [
-      {
-        "year": 2021,
-        "applicants": 11,
-        "passers": 6,
-        "passRate": 54.5
-      },
-      {
-        "year": 2022,
-        "applicants": 10,
-        "passers": 4,
-        "passRate": 40.0
-      },
-      {
-        "year": 2023,
-        "applicants": 8,
-        "passers": 4,
-        "passRate": 50.0
-      },
-      {
-        "year": 2024,
-        "applicants": 6,
-        "passers": 1,
-        "passRate": 16.7
-      },
-      {
-        "year": 2025,
-        "applicants": 8,
-        "passers": 2,
-        "passRate": 25.0
-      }
-    ]
+    "written": [],
+    "practical": []
   }
 }

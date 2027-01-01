@@ -3,61 +3,47 @@
   "name": "건축시공기술사",
   "series": "기술사",
   "field": "건설",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "schedule": [
     {
-      "round": "제138회",
-      "written_reg_start": "2026-01-06",
-      "written_reg_end": "2026-01-09",
-      "written_exam_start": "",
-      "written_exam_end": "",
-      "written_pass": "2026-03-25",
-      "prac_reg_start": "2026-03-03",
-      "prac_reg_end": "2026-04-02",
-      "prac_exam_start": "2026-05-02",
-      "prac_exam_end": "2026-05-16",
-      "prac_pass_start": "",
-      "prac_pass_end": ""
-    },
-    {
-      "round": "제139회",
-      "written_reg_start": "2026-04-13",
-      "written_reg_end": "2026-04-16",
-      "written_exam_start": "",
-      "written_exam_end": "",
-      "written_pass": "2026-06-24",
-      "prac_reg_start": "2026-06-08",
-      "prac_reg_end": "2026-07-02",
-      "prac_exam_start": "2026-08-01",
-      "prac_exam_end": "2026-08-15",
-      "prac_pass_start": "",
-      "prac_pass_end": ""
-    },
-    {
-      "round": "제140회",
-      "written_reg_start": "2026-07-13",
-      "written_reg_end": "2026-07-16",
-      "written_exam_start": "",
-      "written_exam_end": "",
-      "written_pass": "2026-10-07",
-      "prac_reg_start": "2026-08-31",
-      "prac_reg_end": "2026-10-15",
-      "prac_exam_start": "2026-11-14",
-      "prac_exam_end": "2026-11-28",
-      "prac_pass_start": "",
-      "prac_pass_end": ""
-    },
-    {
       "round": "제141회",
-      "written_reg_start": "",
-      "written_reg_end": "",
+      "written_reg_start": "2027-01-05",
+      "written_reg_end": "2027-01-08",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "",
+      "written_pass": "2027-03-17",
       "prac_reg_start": "",
       "prac_reg_end": "",
       "prac_exam_start": "",
       "prac_exam_end": "",
+      "prac_pass_start": "",
+      "prac_pass_end": ""
+    },
+    {
+      "round": "제142회",
+      "written_reg_start": "2027-04-05",
+      "written_reg_end": "2027-04-08",
+      "written_exam_start": "",
+      "written_exam_end": "",
+      "written_pass": "2027-06-30",
+      "prac_reg_start": "2027-06-21",
+      "prac_reg_end": "2027-07-08",
+      "prac_exam_start": "2027-08-07",
+      "prac_exam_end": "2027-08-20",
+      "prac_pass_start": "",
+      "prac_pass_end": ""
+    },
+    {
+      "round": "제143회",
+      "written_reg_start": "2027-07-12",
+      "written_reg_end": "2027-07-15",
+      "written_exam_start": "",
+      "written_exam_end": "",
+      "written_pass": "2027-10-20",
+      "prac_reg_start": "2027-09-20",
+      "prac_reg_end": "2027-11-04",
+      "prac_exam_start": "2027-12-04",
+      "prac_exam_end": "2027-12-17",
       "prac_pass_start": "",
       "prac_pass_end": ""
     }
@@ -65,7 +51,7 @@
   "fee": {
     "written": "67800",
     "practical": "87100",
-    "raw": "1차 : 67800, 2차 : 87100"
+    "raw": "필기: 67800, 면접: 87100"
   },
   "info": [
     {
@@ -78,69 +64,7 @@
     }
   ],
   "stats": {
-    "written": [
-      {
-        "year": 2021,
-        "applicants": 2739,
-        "passers": 147,
-        "passRate": 5.4
-      },
-      {
-        "year": 2022,
-        "applicants": 2322,
-        "passers": 171,
-        "passRate": 7.4
-      },
-      {
-        "year": 2023,
-        "applicants": 2828,
-        "passers": 122,
-        "passRate": 4.3
-      },
-      {
-        "year": 2024,
-        "applicants": 2816,
-        "passers": 124,
-        "passRate": 4.4
-      },
-      {
-        "year": 2025,
-        "applicants": 3147,
-        "passers": 225,
-        "passRate": 7.1
-      }
-    ],
-    "practical": [
-      {
-        "year": 2021,
-        "applicants": 234,
-        "passers": 157,
-        "passRate": 67.1
-      },
-      {
-        "year": 2022,
-        "applicants": 252,
-        "passers": 148,
-        "passRate": 58.7
-      },
-      {
-        "year": 2023,
-        "applicants": 208,
-        "passers": 110,
-        "passRate": 52.9
-      },
-      {
-        "year": 2024,
-        "applicants": 255,
-        "passers": 136,
-        "passRate": 53.3
-      },
-      {
-        "year": 2025,
-        "applicants": 402,
-        "passers": 203,
-        "passRate": 50.5
-      }
-    ]
+    "written": [],
+    "practical": []
   }
 }

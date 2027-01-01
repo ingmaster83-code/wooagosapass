@@ -1,35 +1,35 @@
 {
   "jmcd": "1600",
-  "name": "기상기사",
+  "name": "기상기후기사",
   "series": "기사",
   "field": "환경.에너지",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "schedule": [
     {
       "round": "제1회",
-      "written_reg_start": "2026-01-12",
-      "written_reg_end": "2026-01-15",
+      "written_reg_start": "2027-01-18",
+      "written_reg_end": "2027-01-21",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-03-11",
-      "prac_reg_start": "2026-03-23",
-      "prac_reg_end": "2026-03-26",
-      "prac_exam_start": "2026-04-18",
-      "prac_exam_end": "2026-05-06",
+      "written_pass": "2027-03-10",
+      "prac_reg_start": "2027-03-22",
+      "prac_reg_end": "2027-03-25",
+      "prac_exam_start": "2027-04-17",
+      "prac_exam_end": "2027-05-04",
       "prac_pass_start": "",
       "prac_pass_end": ""
     },
     {
       "round": "제3회",
-      "written_reg_start": "2026-07-20",
-      "written_reg_end": "2026-07-23",
+      "written_reg_start": "2027-07-20",
+      "written_reg_end": "2027-07-23",
       "written_exam_start": "",
       "written_exam_end": "",
-      "written_pass": "2026-09-09",
-      "prac_reg_start": "2026-09-21",
-      "prac_reg_end": "2026-09-28",
-      "prac_exam_start": "2026-10-24",
-      "prac_exam_end": "2026-11-15",
+      "written_pass": "2027-09-08",
+      "prac_reg_start": "2027-09-21",
+      "prac_reg_end": "2027-09-24",
+      "prac_exam_start": "2027-10-30",
+      "prac_exam_end": "2027-11-19",
       "prac_pass_start": "",
       "prac_pass_end": ""
     }
@@ -37,7 +37,7 @@
   "fee": {
     "written": "19400",
     "practical": "33900",
-    "raw": "1차 : 19400, 2차 : 33900"
+    "raw": "필기: 19400, 실기: 33900"
   },
   "info": [
     {
@@ -54,69 +54,7 @@
     }
   ],
   "stats": {
-    "written": [
-      {
-        "year": 2021,
-        "applicants": 443,
-        "passers": 280,
-        "passRate": 63.2
-      },
-      {
-        "year": 2022,
-        "applicants": 367,
-        "passers": 202,
-        "passRate": 55.0
-      },
-      {
-        "year": 2023,
-        "applicants": 409,
-        "passers": 215,
-        "passRate": 52.6
-      },
-      {
-        "year": 2024,
-        "applicants": 436,
-        "passers": 233,
-        "passRate": 53.4
-      },
-      {
-        "year": 2025,
-        "applicants": 464,
-        "passers": 222,
-        "passRate": 47.8
-      }
-    ],
-    "practical": [
-      {
-        "year": 2021,
-        "applicants": 321,
-        "passers": 198,
-        "passRate": 61.7
-      },
-      {
-        "year": 2022,
-        "applicants": 318,
-        "passers": 79,
-        "passRate": 24.8
-      },
-      {
-        "year": 2023,
-        "applicants": 301,
-        "passers": 174,
-        "passRate": 57.8
-      },
-      {
-        "year": 2024,
-        "applicants": 243,
-        "passers": 137,
-        "passRate": 56.4
-      },
-      {
-        "year": 2025,
-        "applicants": 260,
-        "passers": 191,
-        "passRate": 73.5
-      }
-    ]
+    "written": [],
+    "practical": []
   }
 }
